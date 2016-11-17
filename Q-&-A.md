@@ -16,6 +16,16 @@ Not the opposite way round: hence the control loop of machine learning.
 **Q: Show the relation of the ISG ENI (and in particular the Intelligent engine) with work that is being done by other SDOs and other initiatives (relation to MANO, ONF SDN controller, MEC Orchestrator, etc.)**
 
 Need an architecture that shows how ENI sits within the eco system of the evolving NFV, SDN, MANO, MEF & MEC.
--As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
+
+*As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
+
 The figure in the white paper and slide deck are very general
--A new illustration is depicted in the following slides
+
+*A new illustration is depicted in the following slides
+
+**Q: how ENI sits within the eco system of the evolving NFV & MANO**
+
+*The Network Big Data Analysis module of ENI collects the information of MANO’s resource description and  dynamic resource to include complete meta-data and data for lifecycle management of the virtual environment. The output of Network Big Data Analysis can be used to act on service / policy / resource (consistent with MANO) as well as engineering rules, recipes for various actions, policies and processes. 
+
+*There is no closed control loop in MANO. However, the important thing is that the NIE is OUTSIDE of the MANO elements, not inside three. This addresses compatibility and avoids rebuilding MANO components!
+
