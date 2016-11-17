@@ -1,4 +1,5 @@
 **Q: Are these KPIs only on network service level, or do they also cover resource management level?**
+
 * KPIs are performance measures on the network, service and fulfilment, assurance, billing, 
 * Assume measures need to be transferred and used to analyse
 * KPIs may be the resultant measures
@@ -11,7 +12,8 @@ The 4 principles are controlled by Policy. Big Data Analytics are used to feed d
 Not the opposite way round: hence the control loop of machine learning.
 
 **Q: Show the relation of the ISG ENI (and in particular the Intelligent engine) with work that is being done by other SDOs and other initiatives (relation to MANO, ONF SDN controller, MEC Orchestrator, etc.)**
+
 Need an architecture that shows how ENI sits within the eco system of the evolving NFV, SDN, MANO, MEF & MEC.
-As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
+-As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
 The figure in the white paper and slide deck are very general
-A new illustration is depicted in the following slides
+-A new illustration is depicted in the following slides
