@@ -4,6 +4,7 @@
 * Assume measures need to be transferred and used to analyse
 * KPIs may be the resultant measures
 * Big data analytics may be used to verify meeting the KPIs and KQIs: Big Data analytics are used to determine if the KPIs/KQIs are being met or not.
+
 The 4 principles are controlled by Policy. Big Data Analytics are used to feed data into the policy-based control loop, and the decisions are made by policy.
 1. Control which data from which devices are used to calculate KQIs and KPIs,
 1. Control what type of data is used (e.g., should the data be delivered raw, or filtered, or correlated, or transformed somehow),
