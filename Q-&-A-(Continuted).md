@@ -27,28 +27,25 @@ Q.	**Assuming that MEF will define the Policy related topics that are similar to
 
 Regarding Operator Experience:
 
-*    NO SDO is doing anything on operator experience.
-*    The MEF LSO is a great starting place, but the place where operator experience would be addressed is in the SOF, 
-*    The Work in MEF LSO is currently under development. Huawei (John) is the editor of the SOF,  
-*    Currently, there are no plans or proposals to address operator experience in it.
-*    SUPA obviously has nothing to do with operator experience.
+* NO SDO is doing anything on operator experience.
+* The MEF LSO is a great starting place, but the place where operator experience would be addressed is in the SOF, 
+* The Work in MEF LSO is currently under development. Huawei (John) is the editor of the SOF,  
+* Currently, there are no plans or proposals to address operator experience in it.
+* SUPA obviously has nothing to do with operator experience.
 
 Regarding Policy:
 
-   - Most SDOs do not have a policy info or data model. The only three
-     that are known of that do are the IETF, TMF, and the MEF. 
-   - Of these, the TMF model is focused on traditional NMF manual networks.
-   - The IETF SUPA model is a great model. However, it ONLY
-     models imperative policies. Everyone wants "intent", but intent is
-     the exact opposite of imperative (i.e., intent is declarative).
-   - The MEF PDO (Policy-driven Orchestration) project that I lead will
-     start with the latest version of SUPA, and then add in declarative
-     (and possibly other types of) policies. However, there is a second
-     important difference: the MEF PDO will relate policies explicitly to
-     its orchestration architecture. The IETF SUPA model is not related
-     to any architecture. In addition, most SDOs do not have an
-     orchestration architecture specified at this level of detail, and 
-     of those that kind of do (NFV, ONF), neither has a policy model.
+* Most SDOs do not have a policy info or data model.
+
+* The only three that are known of that do are the IETF, TMF, and the MEF.
+
+* Of these, the TMF model is focused on traditional NMF manual networks.
+
+* The IETF SUPA model is a great model. However, it ONLY models imperative policies. Everyone wants "intent", but intent is the exact opposite of imperative (i.e., intent is declarative).
+
+* The MEF PDO (Policy-driven Orchestration) project that I lead will start with the latest version of SUPA, and then add in declarative (and possibly other types of) policies. However, there is a second important difference: the MEF PDO will relate policies explicitly to its orchestration architecture. The IETF SUPA model is not related to any architecture.
+
+* In addition, most SDOs do not have an orchestration architecture specified at this level of detail, and of those that do  (NFV, ONF), neither has a policy model.
 
 Q.	**Will the Interfaces from/to the network intelligent engine be specified: to be generic, and used in any deployment scenario (MEC/NFV/MEF/SDN Controller), or**
 
