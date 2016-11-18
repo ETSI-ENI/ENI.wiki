@@ -1,11 +1,11 @@
-Q.	Show ENI is not reinventing the wheel and that we are reusing work that is being done in other SDOs and reusing legacy systems?
+Q.	**Show ENI is not reinventing the wheel and that we are reusing work that is being done in other SDOs and reusing legacy systems**?
 
-Q.	Show the Growth Path of Network Intelligence
+Q.	**Show the Growth Path of Network Intelligence**
 
-Q.	Assuming that MEF will define the Policy related topics that are similar to ENI:
-a.	Will MEF work on the Same Policy topics?
-b.	Who will define the Lexicon of terms?
-c.	Why start a new ISG if MEF is going to do the work?
+Q.	**Assuming that MEF will define the Policy related topics that are similar to ENI:**
+**a.	Will MEF work on the Same Policy topics?**
+**b.	Who will define the Lexicon of terms?**
+**c.	Why start a new ISG if MEF is going to do the work?**
 
 Q.	Will the Interfaces from/to the network intelligent engine be specified: to be generic, and used in any deployment scenario (MEC/NFV/MEF/SDN Controller), or
 
