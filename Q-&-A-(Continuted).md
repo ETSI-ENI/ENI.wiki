@@ -1,3 +1,7 @@
+* If they need to be modified, they will be modified in the body that owns them 
+* Explain the reuse of the NBI work from IETF SUPA and L3SM
+`* The SUPA work is underway is a draft RFC. Identified revisions will cause input to the RFC process.`
+`* The L3SM work is in Published RFC phase. Identified issues will cause new and informational RCFs to be worked on to complement the work.`
 Q.	**Show ENI is not reinventing the wheel and that we are reusing work that is being done in other SDOs and reusing legacy systems**?
 
 Q.	**Show the Growth Path of Network Intelligence**
