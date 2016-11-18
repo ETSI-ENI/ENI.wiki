@@ -1,3 +1,5 @@
+**Q. Explain how interfaces that are defined elsewhere on NBI are being used here**
+
 * If they need to be modified, they will be modified in the body that owns them 
 * Explain the reuse of the NBI work from IETF SUPA and L3SM
 
