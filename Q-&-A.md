@@ -19,8 +19,6 @@ Need an architecture that shows how ENI sits within the eco system of the evolvi
 
 * As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
 
-The figure in the white paper and slide deck are very general
-
 * A new illustration is depicted in the following slides
 
 **Q: how ENI sits within the eco system of the evolving NFV & MANO**
