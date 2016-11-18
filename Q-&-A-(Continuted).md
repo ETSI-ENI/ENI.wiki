@@ -15,6 +15,9 @@ The important part of ENI is that it ismodel-driven. Hence, it can incorporate 
 
 Q.	**Show ENI is not reinventing the wheel and that we are reusing work that is being done in other SDOs and reusing legacy systems**?
 
+1. Working to analyse the automation needs
+1. Liaise and improve interfaces in the interface specification SDOs
+
 Q.	**Show the Growth Path of Network Intelligence**
 
 Q.	**Assuming that MEF will define the Policy related topics that are similar to ENI:**
