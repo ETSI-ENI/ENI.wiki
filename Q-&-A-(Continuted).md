@@ -25,15 +25,38 @@ Q.	**Assuming that MEF will define the Policy related topics that are similar to
 **b.	Who will define the Lexicon of terms?**
 **c.	Why start a new ISG if MEF is going to do the work?**
 
-Q.	Will the Interfaces from/to the network intelligent engine be specified: to be generic, and used in any deployment scenario (MEC/NFV/MEF/SDN Controller), or
+Regarding Operator Experience:
+   - NO SDO is doing anything on operator experience.
+   - The MEF LSO is a great starting place, but the place where operator experience would be addressed is in the SOF, 
+   - Which is currently under development. John is the editor of the SOF, and currently, 
+   - There are no plans or proposals to address operator experience in it.
+   - SUPA obviously has nothing to do with operator experience.
 
-Q.	Will the Interfaces from/to the network intelligent engine be specified: to be specific for each deployment scenario?
+Regarding Policy:
+   - Most SDOs do not have a policy info or data model. The only three
+     that are known of that do are the IETF, TMF, and the MEF. 
+   - Of these, the TMF model is out of date.
+   - The IETF SUPA model is a great model. However, it ONLY
+     models imperative policies. Everyone wants "intent", but intent is
+     the exact opposite of imperative (i.e., intent is declarative).
+   - The MEF PDO (Policy-driven Orchestration) project that I lead will
+     start with the latest version of SUPA, and then add in declarative
+     (and possibly other types of) policies. However, there is a second
+     important difference: the MEF PDO will relate policies explicitly to
+     its orchestration architecture. The IETF SUPA model is not related
+     to any architecture. In addition, most SDOs do not have an
+     orchestration architecture specified at this level of detail, and 
+     of those that kind of do (NFV, ONF), neither has a policy model.
 
-Q.	Which SDO will standardise this interface; will it be generic or specific?
-a.	If generic; which SDO will standardise the generic interface?
-b.	If specific; which SDOs will standardise the specific interfaces, and the interworking?
+Q.	**Will the Interfaces from/to the network intelligent engine be specified: to be generic, and used in any deployment scenario (MEC/NFV/MEF/SDN Controller), or**
 
-Q.	What is the role for ISG ENI: on the specification: generic or specific interface
+Q.	**Will the Interfaces from/to the network intelligent engine be specified: to be specific for each deployment scenario?**
 
-Q.	A Generic interface is more efficient, in terms of usability:
-a.	Who has the knowledge to fit all the deployment scenarios?
+Q.	**Which SDO will standardise this interface; will it be generic or specific?**
+**a.	If generic; which SDO will standardise the generic interface?**
+**b.	If specific; which SDOs will standardise the specific interfaces, and the interworking?**
+
+Q.	**What is the role for ISG ENI: on the specification: generic or specific interface?**
+
+Q.	**A Generic interface is more efficient, in terms of usability:**
+**a.	Who has the knowledge to fit all the deployment scenarios?**
