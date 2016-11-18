@@ -26,16 +26,18 @@ Q.	**Assuming that MEF will define the Policy related topics that are similar to
 **c.	Why start a new ISG if MEF is going to do the work?**
 
 Regarding Operator Experience:
-   - NO SDO is doing anything on operator experience.
-   - The MEF LSO is a great starting place, but the place where operator experience would be addressed is in the SOF, 
-   - Which is currently under development. John is the editor of the SOF, and currently, 
-   - There are no plans or proposals to address operator experience in it.
-   - SUPA obviously has nothing to do with operator experience.
+
+*    NO SDO is doing anything on operator experience.
+*    The MEF LSO is a great starting place, but the place where operator experience would be addressed is in the SOF, 
+*    The Work in MEF LSO is currently under development. Huawei (John) is the editor of the SOF,  
+*    Currently, there are no plans or proposals to address operator experience in it.
+*    SUPA obviously has nothing to do with operator experience.
 
 Regarding Policy:
+
    - Most SDOs do not have a policy info or data model. The only three
      that are known of that do are the IETF, TMF, and the MEF. 
-   - Of these, the TMF model is out of date.
+   - Of these, the TMF model is focused on traditional NMF manual networks.
    - The IETF SUPA model is a great model. However, it ONLY
      models imperative policies. Everyone wants "intent", but intent is
      the exact opposite of imperative (i.e., intent is declarative).
