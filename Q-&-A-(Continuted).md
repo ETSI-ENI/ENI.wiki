@@ -7,6 +7,8 @@
 
      * The L3SM work is in Published RFC phase. Identified issues will cause new and informational RCFs to be worked on to complement the work.
 
+![](https://cloud.githubusercontent.com/assets/23520119/20488733/1074fb28-b000-11e6-8fda-b89f27eaf68c.png)
+
 A. IETF SUPA does not (yet) define interfaces. It defines an information model and a YANG data model.While one could build interfaces, that is currently not covered inthe current SUPA charter. Same with L3SM, L2SM, and I2NSF.
 
 ENI can use the output of all of these WGs (and others,such as I2RS), but as input to its models.
@@ -14,6 +16,8 @@ ENI can use the output of all of these WGs (and others,such as I2RS), but as in
 The important part of ENI is that it is model-driven. Hence, it can incorporate anymodel (IETF, MEF, ONF, etc.). The functionof the ENI logic is to interpret the modelsand incorporate them into its framework asknowledge.
 
 Q.	**Show ENI is not reinventing the wheel and that we are reusing work that is being done in other SDOs and reusing legacy systems**?
+
+![](https://cloud.githubusercontent.com/assets/23520119/20488779/351016ca-b000-11e6-80d1-0d7596e334ae.png)
 
 1. Working to analyse the automation needs
 1. Liaise and improve interfaces in the interface specification SDOs
@@ -32,6 +36,8 @@ Regarding Operator Experience:
 * The Work in MEF LSO is currently under development. Huawei (John) is the editor of the SOF,  
 * Currently, there are no plans or proposals to address operator experience in it.
 * SUPA obviously has nothing to do with operator experience.
+
+![](https://cloud.githubusercontent.com/assets/23520119/20488754/26e76210-b000-11e6-94ef-bf458e5ee1ab.png)
 
 Regarding Policy:
 
