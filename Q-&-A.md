@@ -35,6 +35,9 @@ Need an architecture that shows how ENI sits within the eco system of the evolvi
 
 * There is no closed control loop in MANO. However, the important thing is that the NIE is OUTSIDE of the MANO elements, not inside three. This addresses compatibility and avoids rebuilding MANO components!
 
+See the Close look expected in ENI:
+![](https://cloud.githubusercontent.com/assets/23520119/20488642/b4185b54-afff-11e6-98cc-6b6321fd1e96.png)
+
 See the interaction with MEF LSO:
 ![](https://cloud.githubusercontent.com/assets/23520119/20488406/c74ab420-affe-11e6-806c-9114c00a8c3c.png)
 
