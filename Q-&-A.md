@@ -17,11 +17,11 @@ Not the opposite way round: hence the control loop of machine learning.
 
 Need an architecture that shows how ENI sits within the eco system of the evolving NFV, SDN, MANO, MEF & MEC.
 
-https://cloud.githubusercontent.com/assets/23520119/20488365/a056054a-affe-11e6-86c2-fda68664097e.png
+![](https://cloud.githubusercontent.com/assets/23520119/20488365/a056054a-affe-11e6-86c2-fda68664097e.png)
 
 * As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
 
-https://cloud.githubusercontent.com/assets/23520119/20488219/1d8b5afc-affe-11e6-8c20-630829ee89e5.png
+![](https://cloud.githubusercontent.com/assets/23520119/20488219/1d8b5afc-affe-11e6-8c20-630829ee89e5.png)
 
 * A new illustration is depicted in the following slides
 
@@ -29,12 +29,12 @@ https://cloud.githubusercontent.com/assets/23520119/20488219/1d8b5afc-affe-11e6-
 
 **Q: how ENI sits within the eco system of the evolving NFV & MANO**
 
-https://cloud.githubusercontent.com/assets/23520119/20488201/1039e01c-affe-11e6-992a-216c4c798b2a.png
+![](https://cloud.githubusercontent.com/assets/23520119/20488201/1039e01c-affe-11e6-992a-216c4c798b2a.png)
 
 * The Network Big Data Analysis module of ENI collects the information of MANO’s resource description and  dynamic resource to include complete meta-data and data for lifecycle management of the virtual environment. The output of Network Big Data Analysis can be used to act on service / policy / resource (consistent with MANO) as well as engineering rules, recipes for various actions, policies and processes. 
 
 * There is no closed control loop in MANO. However, the important thing is that the NIE is OUTSIDE of the MANO elements, not inside three. This addresses compatibility and avoids rebuilding MANO components!
 
 See the interaction with MEF LSO:
-https://cloud.githubusercontent.com/assets/23520119/20488406/c74ab420-affe-11e6-806c-9114c00a8c3c.png
+![](https://cloud.githubusercontent.com/assets/23520119/20488406/c74ab420-affe-11e6-806c-9114c00a8c3c.png)
 
