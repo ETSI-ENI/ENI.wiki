@@ -1,4 +1,4 @@
-**Q. Explain how interfaces that are defined elsewhere on NBI are being used here**
+******Q. Explain how interfaces that are defined elsewhere on NBI are being used here**
 
 * If they need to be modified, they will be modified in the body that owns them 
 * Explain the reuse of the NBI work from IETF SUPA and L3SM
@@ -57,11 +57,20 @@ Q.	**Will the Interfaces from/to the network intelligent engine be specified: to
 
 Q.	**Will the Interfaces from/to the network intelligent engine be specified: to be specific for each deployment scenario?**
 
+**A. The interfaces need to be specified in a Generic way**
+
 Q.	**Which SDO will standardise this interface; will it be generic or specific?**
 **a.	If generic; which SDO will standardise the generic interface?**
 **b.	If specific; which SDOs will standardise the specific interfaces, and the interworking?**
 
+**A. This needs to be worked out: as multiple expertise will be needed: Generic specification using a self learning AI approach and liaison to individual areas of expertise is expected.**
+
 Q.	**What is the role for ISG ENI: on the specification: generic or specific interface?**
+
+**A. This needs to be worked out: as multiple expertise will be needed: Generic specification using a self learning AI approach and liaison to individual areas of expertise is expected.**
 
 Q.	**A Generic interface is more efficient, in terms of usability:**
 **a.	Who has the knowledge to fit all the deployment scenarios?**
+
+A. Liaison and cooperation are the preferred ways to proceed.
+
