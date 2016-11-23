@@ -1,4 +1,4 @@
-# Meeting Invitation of Workshop on *The Need for Network Intelligence*,
+# Meeting Invitation of Workshop on *The Need for Network Intelligence*
 > Shenzhen, P.R. of China, 16 December 2016
 
 
