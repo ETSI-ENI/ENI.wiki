@@ -28,7 +28,7 @@ We look forward to seeing you again soon,
 
 ##MEETING AGENDA
 
-Friday 16th December, 09:00 - 15:30, Huawei ENIINE(used to be INE) Workshop
+Friday 16th December, 09:00 - 15:30, Huawei [ENI](https://github.com/ETSI-ENI/ENI/wiki/Introduction)(used to be INE) Workshop
 
 (The agenda may be adjusted later.)
 Meeting Room: YuanJing Hall 1, 3rd Floor, Hilton Shenzhen Futian
