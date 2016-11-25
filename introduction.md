@@ -1,0 +1,9 @@
+The ultimate goal of development of science and technology, is to improve the human experience, i.e. to be more suitable for human to use, to simplify the human-machine interaction.
+
+Over the last two decades’, enormous transitions have been made for the end user experience from dedicated Voice and text mobile telephony, utilizing international standards, though company propriety operating systems to a global open software market for tablets and smart phones, and user customization of data services based on a reliable market for apps. The traditional networks are still greatly in evidence; we see the promise of SDN/NFV with orchestration and componentization, however, the open software and network management revolution is still anticipated. Software to enable intelligent network management and re-configuration may be expected. Freedom for operators to enter policy intent and allow the network to configure, optimise and run to the best of its efficiency is in many cases a dream.
+
+The pain spot of operator equipment is the need for man-machine interaction. The complex experience, Human-dependent decision, complex manual configuration, results in low resource utilization.
+
+We propose Experiential Network Intelligence (ENI) to enhance Network Experience by intelligence in the policy-service-resource management and with the help of data collection analysis of the communications network to the European Telecoms standards Institute (ETSI). 
+
+Experiential Network Intelligence (ENI) performs a broad variety of network functions and services. Using an Intelligent Engine and Policy-Service-Resource-based modelling to enhance the network management and users experience across networks including: NFV, SDN, IPv6 and legacy networks; including data centers networks providing fixed services and networks providing mobile services.
