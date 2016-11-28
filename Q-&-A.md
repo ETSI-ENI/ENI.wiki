@@ -25,7 +25,7 @@ Need an architecture that shows how ENI sits within the eco system of the evolvi
 
 * A new illustration is depicted in the following slides
 
-![image](https://cloud.githubusercontent.com/assets/23520119/20665185/770bed46-b556-11e6-8800-93582b88816e.png)
+![image](https://cloud.githubusercontent.com/assets/23520119/20682760/19c99af2-b5a1-11e6-91f3-9ee25dff4f3d.png)
 
 **Q: how ENI sits within the eco system of the evolving NFV & MANO**
 
