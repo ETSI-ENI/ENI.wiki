@@ -21,7 +21,7 @@ Need an architecture that shows how ENI sits within the eco system of the evolvi
 
 * As seen MEC on the later illustration MEC is within the CPE & Access Network. It is therefore expected to have a limited relation to ENI. 
 
-![](https://cloud.githubusercontent.com/assets/23520119/20488219/1d8b5afc-affe-11e6-8c20-630829ee89e5.png)
+![image](https://cloud.githubusercontent.com/assets/23520119/20665024/ca68b52e-b555-11e6-9e83-8d30109dc473.png)
 
 * A new illustration is depicted in the following slides
 
@@ -29,7 +29,7 @@ Need an architecture that shows how ENI sits within the eco system of the evolvi
 
 **Q: how ENI sits within the eco system of the evolving NFV & MANO**
 
-![](https://cloud.githubusercontent.com/assets/23520119/20488201/1039e01c-affe-11e6-992a-216c4c798b2a.png)
+![image](https://cloud.githubusercontent.com/assets/23520119/20665074/01f100f0-b556-11e6-8232-a045a57fd15e.png)
 
 * The Network Big Data Analysis module of ENI collects the information of MANO’s resource description and  dynamic resource to include complete meta-data and data for lifecycle management of the virtual environment. The output of Network Big Data Analysis can be used to act on service / policy / resource (consistent with MANO) as well as engineering rules, recipes for various actions, policies and processes. 
 
